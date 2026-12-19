@@ -22,6 +22,10 @@
 
 ---
 
+## 📌 About
+
+Welth is a full-stack, AI-powered personal finance web app. It helps you track income and expenses, manage multiple accounts, set a monthly budget, and get smart insights. Built with Next.js, Clerk, Prisma, PostgreSQL, Inngest, ArcJet, Resend, and Google Gemini.
+
 ## ✨ What is Welth?
 
 Welth is a full-stack, AI-powered personal finance web app. It helps you track income and expenses, manage multiple accounts, set a monthly budget, and get smart insights — all in one place.
